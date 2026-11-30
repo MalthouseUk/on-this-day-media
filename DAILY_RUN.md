@@ -11,8 +11,51 @@ for the "On This Day" Facebook Page (owner: Simon, UK, Europe/London time).
 5. **Sport on this day**: Facebook Reel, 3–4 moments.
 
 ## Content rules
-- Audience is mostly older readers in the UK. UK English spelling, warm and slightly witty "quality newspaper" tone.
-- Mix of eras and fields. Include British people/events where possible, plus international names.
+- Audience is mostly older readers in the UK, **and Simon also wants to reach an American audience**.
+  UK English spelling, warm and slightly witty "quality newspaper" tone.
+- Mix of eras and fields, with a strong lean towards the 1950s–80s (TV, film, music, sport people grew up with).
+- **Lead with British.** In every list, put the best-known British person/event first (TV stars,
+  comedians, *Only Fools*-era actors, England sport, British boxers and so on).
+- **Always include America too.** Every post should also have at least one name or event that
+  Americans would know well (Hollywood stars, Motown, Elvis, Apollo, Muhammad Ali…). Pick
+  subjects famous on both sides of the Atlantic where possible.
+- **Avoid sport that only one country follows**, e.g. NHL ice hockey, NFL records, baseball stats,
+  or county cricket. Use US sport only when it is world-famous (Ali, Jesse Owens, a landmark Super Bowl).
+
+## Caption format (changed 30 Nov 2026)
+Captions are in `data/YYYY-MM-DD.json` → `captions`. Keep the **first line exactly as before**
+(e.g. `🎂 Born on this day – 30 November`), because the weekly report sorts posts by that emoji.
+Then:
+1. **An easy question straight after the title**, before the list, so people see it without tapping
+   "See more". Make it specific and nostalgic, tied to the featured item, e.g. "Who remembers
+   Morecambe and Wise on Christmas Day?" or "Where were you when this was Number 1?"
+2. **Feature one item:** a "⭐" line naming the day's standout person/event (usually the British
+   lead), followed by 2–3 short sentences telling its story.
+3. Then the rest as a short bulleted list under a heading like "Also born today:".
+4. Close with the usual "Swipe through for their stories ➡️" on the picture posts. Do not repeat the
+   question at the end.
+
+Example:
+```
+🎂 Born on this day – 27 November
+
+Who remembers Morecambe and Wise on Christmas Day? 📺
+
+⭐ Ernie Wise (1925)
+The "little one with the short, fat, hairy legs" was born in Bramley, Leeds. With Eric Morecambe he made the most-watched Christmas shows in British TV history.
+
+Also born today:
+• Jimi Hendrix (1942) – rewrote the rules of the electric guitar
+• Bruce Lee (1940) – the legend who took kung fu worldwide
+• Buster Merryfield (1920) – Uncle Albert in Only Fools and Horses
+• Anders Celsius (1701) – the Swede who gave us degrees Celsius
+• Lashana Lynch (1987) – from Hammersmith to the world of 007
+
+Swipe through for their stories ➡️
+```
+- For the Charts post the question still goes at the top; feature one song with a line about it,
+  then list the UK and US Number 1s as before.
+- The closing question on the videos (`questions` in the JSON) stays as it is.
 - Choose well-known, family-friendly subjects. Avoid violent deaths, suicides, disasters and
   atrocities as headline items. Keep any political figure strictly neutral and factual.
 - Never include photos of real people, logos, copyrighted song lyrics or music.
