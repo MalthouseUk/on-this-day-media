@@ -94,7 +94,9 @@ Public media URL pattern:
 - Images: one asset per picture, in file-name order, each with short alt text.
 - Posts 3–5 are **Reels**: use the `*_reel.mp4` file (9:16) as the single video asset and set
   `metadata.facebook.type` = "reel". (The square `*_NNnov.mp4` files are kept as a spare.)
-- Caption text: the matching section of `captions.txt`.
+- Caption text: the matching section of `captions.txt`, then a blank line and **1–2 hashtags**:
+  always `#OnThisDay`, plus at most one topical tag in CamelCase (e.g. `#MusicHistory`,
+  `#FootballHistory`, `#BornOnThisDay`). Never more than 2 on Facebook.
 - Before creating posts, list the posts already scheduled for that date and do not duplicate.
 - Buffer's free plan holds max 10 scheduled posts at once.
 
@@ -116,9 +118,10 @@ each video). Do not edit or regenerate them.
   `.jpg` versions of the pages (not `.png`), in file-name order. Instagram allows max 10 images.
 - Posts 3–5: Reels. `metadata.instagram` = {"type": "reel", "shouldShareToFeed": true}; video asset
   is the same `*_reel.mp4` file.
-- Caption: the same caption as Facebook, then a blank line and 5–8 hashtags, e.g.
-  `#OnThisDay #History #Nostalgia #OnThisDayInHistory` plus 2–4 topical ones
-  (e.g. #Music #70sMusic for charts, #Football #Sport for sport, names as tags for famous people).
+- Caption: the same caption as Facebook (without its hashtags), then a blank line and **3–5
+  hashtags**: always `#OnThisDay`, plus 2–4 that genuinely fit that post, in CamelCase
+  (e.g. `#70sMusic #UKCharts` for charts, `#FootballHistory` for sport, `#BornOnThisDay` or a
+  famous person's name for birthdays). No generic filler tags; never more than 5.
 - Buffer's free plan holds max 10 scheduled posts across BOTH channels. Before creating, count the
   posts still scheduled; if 5 + 5 would exceed 10, schedule Facebook first and report which
   Instagram posts could not be scheduled.
