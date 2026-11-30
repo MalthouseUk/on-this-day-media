@@ -1,0 +1,201 @@
+{
+  "dateline": "TUESDAY, 1 DECEMBER 2026",
+  "day": "1 December",
+  "born": [
+    {
+      "name": "Gilbert O’Sullivan",
+      "role": "Singer-songwriter",
+      "short": "Alone Again (Naturally) – and Clair",
+      "born": "1 December 1946",
+      "died": null,
+      "bio": [
+        "Born Raymond O’Sullivan in Waterford, Ireland, he moved to Swindon as a boy and first caught the eye in a pudding-basin haircut and short trousers.",
+        "Clair and Get Down were UK Number 1s, while Alone Again (Naturally) spent six weeks at the top in America in 1972.",
+        "Still writing and touring, he marked sixty years in music in 2026 with a UK tour and a new album, On the Record."
+      ]
+    },
+    {
+      "name": "Madame Tussaud",
+      "role": "Wax sculptor",
+      "short": "The woman behind the waxworks",
+      "born": "1 December 1761",
+      "died": "16 April 1850",
+      "bio": [
+        "Marie Grosholtz was born in Strasbourg and learned the art of wax modelling from Philippe Curtius, the doctor her mother kept house for in Paris.",
+        "She modelled the famous faces of the French Revolution, then came to Britain in 1802 and toured her exhibition for more than thirty years.",
+        "In 1835 she settled in Baker Street, London. Madame Tussauds is now one of the most famous attractions in the world."
+      ]
+    },
+    {
+      "name": "Bette Midler",
+      "role": "Singer and actress",
+      "short": "The Divine Miss M",
+      "born": "1 December 1945",
+      "died": null,
+      "bio": [
+        "Born in Honolulu, Hawaii, she began on Broadway in Fiddler on the Roof before becoming a cabaret sensation in New York, with Barry Manilow on piano.",
+        "The Rose earned her an Oscar nomination, and Wind Beneath My Wings, from Beaches, became one of the best-loved songs of 1989.",
+        "Hocus Pocus made her a Halloween favourite for new generations, and in 2026 she was named winner of the Woody Guthrie Prize."
+      ]
+    },
+    {
+      "name": "Richard Pryor",
+      "role": "Comedian and actor",
+      "short": "The comedians’ comedian",
+      "born": "1 December 1940",
+      "died": "10 December 2005",
+      "bio": [
+        "Raised in Peoria, Illinois, he turned a tough childhood into fearless, brilliantly honest stand-up that changed American comedy for good.",
+        "On screen he formed a much-loved double act with Gene Wilder in Silver Streak, Stir Crazy and See No Evil, Hear No Evil.",
+        "In 1998 he became the very first winner of the Mark Twain Prize for American Humor. He died in 2005, aged 65."
+      ]
+    },
+    {
+      "name": "Lee Trevino",
+      "role": "Golfer",
+      "short": "Supermex, golf’s great joker",
+      "born": "1 December 1939",
+      "died": null,
+      "bio": [
+        "Born in Dallas, Texas, he taught himself the game working as a caddie and hustled bets on public courses before turning professional.",
+        "He won six majors, including the US Open twice and the Open Championship at Royal Birkdale in 1971 and Muirfield in 1972.",
+        "Famous for his chatter and wisecracks, he even survived being struck by lightning during a tournament in 1975."
+      ]
+    },
+    {
+      "name": "Lou Rawls",
+      "role": "Soul singer",
+      "short": "The silky voice of soul",
+      "born": "1 December 1933",
+      "died": "6 January 2006",
+      "bio": [
+        "Raised in Chicago, he sang gospel in church and toured with Sam Cooke before launching a solo career in the 1960s.",
+        "His 1976 hit You’ll Never Find Another Love Like Mine was a smash on both sides of the Atlantic and earned him a Grammy nomination.",
+        "He also hosted a long-running telethon that raised millions for black colleges in America. He died in 2006."
+      ]
+    }
+  ],
+  "remembered": [
+    {
+      "name": "Terry Griffiths",
+      "role": "Snooker world champion",
+      "short": "The 1979 world champion",
+      "born": "16 October 1947",
+      "died": "1 December 2024",
+      "bio": [
+        "Born in Llanelli, he worked as a miner, postman and bus conductor before turning professional at snooker in 1978.",
+        "Just a year later he won the World Championship at the Crucible at his very first attempt, beating Dennis Taylor in the final.",
+        "Later a respected coach and BBC commentator, he was loved for his patience and good humour. He died in 2024, aged 77."
+      ]
+    },
+    {
+      "name": "Anton Rodgers",
+      "role": "Actor",
+      "short": "The charming star of May to December",
+      "born": "10 January 1933",
+      "died": "1 December 2007",
+      "bio": [
+        "Born in Wisbech, Cambridgeshire, he trained at LAMDA and became a familiar face on the London stage and in British films.",
+        "He starred with Julia McKenzie in the sitcom Fresh Fields, then as the widowed solicitor Alec Callender in May to December.",
+        "He also appeared in the film Dirty Rotten Scoundrels with Michael Caine. He died in 2007, aged 74."
+      ]
+    },
+    {
+      "name": "Stéphane Grappelli",
+      "role": "Jazz violinist",
+      "short": "The grandfather of jazz violin",
+      "born": "26 January 1908",
+      "died": "1 December 1997",
+      "bio": [
+        "Born in Paris, he formed the Quintette du Hot Club de France with guitarist Django Reinhardt in 1934, creating a dazzling new kind of jazz.",
+        "He spent the war years playing in London, and later made a string of much-loved albums with the violinist Yehudi Menuhin.",
+        "Still performing into his late eighties, he died in Paris in 1997, aged 89."
+      ]
+    },
+    {
+      "name": "James Baldwin",
+      "role": "Writer",
+      "short": "A great voice of American letters",
+      "born": "2 August 1924",
+      "died": "1 December 1987",
+      "bio": [
+        "Born in Harlem, New York, he was a teenage preacher before turning to writing and moving to Paris in 1948.",
+        "His novel Go Tell It on the Mountain and his essays in The Fire Next Time made him one of the great writers of his age.",
+        "A powerful voice of the civil rights era, he died at his home in the south of France in 1987, aged 63."
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": "1990",
+      "head": "Britain joins the Continent",
+      "body": "Tunnellers Graham Fagg and Philippe Cozette shake hands deep beneath the Channel as the English and French tunnels finally meet."
+    },
+    {
+      "year": "1919",
+      "head": "A first for women",
+      "body": "American-born Nancy Astor takes her seat for Plymouth Sutton, becoming the first woman to sit as an MP in the House of Commons."
+    },
+    {
+      "year": "1955",
+      "head": "She kept her seat",
+      "body": "Rosa Parks refuses to give up her bus seat in Montgomery, Alabama. Her arrest sparks the Montgomery bus boycott."
+    },
+    {
+      "year": "1976",
+      "head": "The air turns blue",
+      "body": "The Sex Pistols appear live on Thames TV’s Today with Bill Grundy, and their language makes front-page headlines the next morning."
+    }
+  ],
+  "charts": [
+    {
+      "year": "1967",
+      "uk": ["Long John Baldry", "Let the Heartaches Begin"],
+      "us": ["The Monkees", "Daydream Believer"]
+    },
+    {
+      "year": "1976",
+      "uk": ["Showaddywaddy", "Under the Moon of Love"],
+      "us": ["Rod Stewart", "Tonight’s the Night (Gonna Be Alright)"]
+    },
+    {
+      "year": "1987",
+      "uk": ["T’Pau", "China in Your Hand"],
+      "us": ["Belinda Carlisle", "Heaven Is a Place on Earth"]
+    }
+  ],
+  "sport": [
+    {
+      "year": "2018",
+      "head": "Fury rises from the canvas",
+      "body": "Tyson Fury is floored twice but gets up in the 12th round in Los Angeles. His fight with Deontay Wilder ends in a split draw."
+    },
+    {
+      "year": "1973",
+      "head": "Golden Bear’s milestone",
+      "body": "Jack Nicklaus becomes the first golfer to earn $2 million in prize money on the US PGA Tour."
+    },
+    {
+      "year": "2012",
+      "head": "All Blacks beaten",
+      "body": "England thrash world champions New Zealand 38–21 at Twickenham, ending their 20-match unbeaten run."
+    },
+    {
+      "year": "2019",
+      "head": "Hamilton signs off in style",
+      "body": "Lewis Hamilton wins the Abu Dhabi Grand Prix from pole to cap the season of his sixth Formula 1 world title."
+    }
+  ],
+  "questions": {
+    "history": "Which of these surprised you most?",
+    "charts": "Which one would you put on first?",
+    "sport": "Do you remember any of these?"
+  },
+  "captions": {
+    "born": "🎂 Born on this day – 1 December\n\nWho remembers Gilbert O'Sullivan in his flat cap and short trousers? 🎹\n\n⭐ Gilbert O'Sullivan (1946)\nBorn in Waterford and raised in Swindon, he gave us Clair, Get Down and Alone Again (Naturally), which topped the American charts for six weeks. Sixty years on, he is still writing and touring.\n\nAlso born today:\n• Madame Tussaud (1761) – the woman behind the famous waxworks\n• Bette Midler (1945) – the Divine Miss M\n• Richard Pryor (1940) – the comedians' comedian\n• Lee Trevino (1939) – golf's great joker, twice Open champion\n• Lou Rawls (1933) – the silky voice of soul\n\nSwipe through for their stories ➡️",
+    "remembered": "🕊️ We remember – 1 December\n\nWho stayed up to watch Terry Griffiths win at the Crucible in 1979? 🎱\n\n⭐ Terry Griffiths (2024)\nThe former miner, postman and bus conductor from Llanelli won the World Snooker Championship at his very first attempt. He went on to become one of the game's best-loved coaches and commentators.\n\nAlso remembered today:\n• Anton Rodgers (2007) – star of May to December and Fresh Fields\n• Stéphane Grappelli (1997) – the grandfather of jazz violin\n• James Baldwin (1987) – a great voice of American letters\n\nSwipe through for their stories ➡️",
+    "history": "📜 On this day in history – 1 December\n\nDid you ever take the train through the Channel Tunnel? 🚄\n\n⭐ 1990 – The Channel Tunnel breakthrough\nDeep beneath the sea, Englishman Graham Fagg and Frenchman Philippe Cozette shook hands as the two tunnels finally met. For the first time since the Ice Age, Britain was joined to the Continent.\n\nAlso on this day:\n• 1919 – American-born Nancy Astor becomes the first woman to take her seat as an MP\n• 1955 – Rosa Parks refuses to give up her bus seat in Montgomery, Alabama\n• 1976 – The Sex Pistols turn the air blue on Bill Grundy's Today show",
+    "charts": "🎵 Number one on this day – 1 December\n\nWhere were you when T'Pau's China in Your Hand was Number 1? 🎶\n\n⭐ Rod Stewart – \"Tonight's the Night (Gonna Be Alright)\"\nThe lad from Highgate spent eight weeks at the top in America with this one in 1976 – his longest-running American Number 1.\n\n🇬🇧 UK\n• 1967 – Long John Baldry, \"Let the Heartaches Begin\"\n• 1976 – Showaddywaddy, \"Under the Moon of Love\"\n• 1987 – T'Pau, \"China in Your Hand\"\n\n🇺🇸 US\n• 1967 – The Monkees, \"Daydream Believer\"\n• 1976 – Rod Stewart, \"Tonight's the Night (Gonna Be Alright)\"\n• 1987 – Belinda Carlisle, \"Heaven Is a Place on Earth\"",
+    "sport": "🏆 Sport on this day – 1 December\n\nWere you up in the middle of the night to watch Fury v Wilder? 🥊\n\n⭐ 2018 – Tyson Fury gets up off the canvas\nIn Los Angeles, Fury was knocked down twice by Deontay Wilder, the second time in the 12th round – but he rose to finish the fight. It ended in a split draw, and many felt the Briton had done enough to win.\n\nAlso on this day:\n• 1973 – Jack Nicklaus becomes the first golfer to earn $2 million on the US PGA Tour\n• 2012 – England beat world champions New Zealand 38–21 at Twickenham\n• 2019 – Lewis Hamilton wins in Abu Dhabi to round off his sixth title-winning season"
+  }
+}
