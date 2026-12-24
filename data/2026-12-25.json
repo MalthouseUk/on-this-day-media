@@ -1,0 +1,214 @@
+{
+  "dateline": "FRIDAY, 25 DECEMBER 2026",
+  "day": "25 December",
+  "born": [
+    {
+      "name": "Kenny Everett",
+      "role": "DJ and comedian",
+      "short": "Radio's zaniest voice and TV's wildest show",
+      "born": "25 December 1944",
+      "died": "4 April 1995",
+      "bio": [
+        "Born Maurice Cole in Seaforth, Lancashire, he began on pirate Radio London and was one of the first DJs on BBC Radio 1 in 1967.",
+        "His homemade jingles and silly voices made him a radio legend, and he later became a much-loved fixture on Capital Radio in London.",
+        "On TV, The Kenny Everett Video Show gave us Sid Snot, Cupid Stunt and Captain Kremmen – all done in the best possible taste."
+      ]
+    },
+    {
+      "name": "Annie Lennox",
+      "role": "Singer, Eurythmics",
+      "short": "The voice of Sweet Dreams",
+      "born": "25 December 1954",
+      "died": null,
+      "bio": [
+        "Born in Aberdeen, she studied at the Royal Academy of Music in London before forming Eurythmics with Dave Stewart.",
+        "Sweet Dreams (Are Made of This) topped the American charts in 1983, and her solo album Diva followed in 1992.",
+        "She has won eight Brit Awards and an Oscar, for the Lord of the Rings song Into the West. She is 72 today."
+      ]
+    },
+    {
+      "name": "Shane MacGowan",
+      "role": "Singer-songwriter, The Pogues",
+      "short": "The man behind Fairytale of New York",
+      "born": "25 December 1957",
+      "died": "30 November 2023",
+      "bio": [
+        "Born in Pembury, Kent, to Irish parents, he spent his early childhood in County Tipperary before the family settled in London.",
+        "As frontman of The Pogues he mixed punk with Irish folk, and his songs made him one of the great poets of popular music.",
+        "His duet with Kirsty MacColl, Fairytale of New York, is still Britain's favourite Christmas song for many. He died in 2023, aged 65."
+      ]
+    },
+    {
+      "name": "Humphrey Bogart",
+      "role": "Hollywood star",
+      "short": "Here's looking at you, kid",
+      "born": "25 December 1899",
+      "died": "14 January 1957",
+      "bio": [
+        "Born in New York City on Christmas Day, he spent years playing gangsters and tough guys before becoming Hollywood's greatest leading man.",
+        "The Maltese Falcon, Casablanca and The Big Sleep made him a screen legend, and he won the Oscar for The African Queen.",
+        "He married Lauren Bacall, his co-star in To Have and Have Not, in 1945. He died in 1957, aged 57."
+      ]
+    },
+    {
+      "name": "Sissy Spacek",
+      "role": "Oscar-winning actress",
+      "short": "From Carrie to Coal Miner's Daughter",
+      "born": "25 December 1949",
+      "died": null,
+      "bio": [
+        "Born Mary Elizabeth Spacek in Quitman, Texas, she first went to New York hoping to make it as a singer.",
+        "Her terrifying turn in Carrie (1976) brought her first Oscar nomination, and she won Best Actress playing Loretta Lynn in Coal Miner's Daughter.",
+        "She has been nominated for six Academy Awards in all and is still acting today. She is 77 today."
+      ]
+    },
+    {
+      "name": "Isaac Newton",
+      "role": "Scientist and mathematician",
+      "short": "The man who explained gravity",
+      "born": "25 December 1642",
+      "died": "20 March 1727",
+      "bio": [
+        "Born at Woolsthorpe Manor in Lincolnshire on Christmas Day – by the calendar used in England at the time – he went on to study at Cambridge.",
+        "His laws of motion and theory of gravity, set out in his Principia of 1687, changed science for ever.",
+        "He also built the first practical reflecting telescope and showed that white light is made of colours. He is buried in Westminster Abbey."
+      ]
+    }
+  ],
+  "remembered": [
+    {
+      "name": "George Michael",
+      "role": "Singer-songwriter",
+      "short": "The voice behind Last Christmas",
+      "born": "25 June 1963",
+      "died": "25 December 2016",
+      "bio": [
+        "Born Georgios Panayiotou in East Finchley, north London, he formed Wham! with his school friend Andrew Ridgeley.",
+        "Wham! gave us Wake Me Up Before You Go-Go and Last Christmas, and his solo album Faith topped the American charts in 1988.",
+        "He sold more than 100 million records and quietly gave millions to charity. He died on Christmas Day 2016, aged 53."
+      ]
+    },
+    {
+      "name": "Charlie Chaplin",
+      "role": "Comedy film legend",
+      "short": "The Little Tramp",
+      "born": "16 April 1889",
+      "died": "25 December 1977",
+      "bio": [
+        "Born in Walworth, south London, he grew up in poverty and was performing on the music-hall stage as a boy.",
+        "In Hollywood his Little Tramp, with bowler hat, cane and baggy trousers, became the most famous screen character in the world.",
+        "He made classics such as The Gold Rush and Modern Times, and was knighted in 1975. He died in Switzerland, aged 88."
+      ]
+    },
+    {
+      "name": "Dean Martin",
+      "role": "Singer, actor and entertainer",
+      "short": "The King of Cool",
+      "born": "7 June 1917",
+      "died": "25 December 1995",
+      "bio": [
+        "Born Dino Crocetti in Steubenville, Ohio, he found fame in a hugely popular comedy double act with Jerry Lewis.",
+        "Hits such as That's Amore and Everybody Loves Somebody made him a star, and he was part of Sinatra's famous Rat Pack.",
+        "The Dean Martin Show ran on American television for nine years. He died on Christmas Day 1995, aged 78."
+      ]
+    },
+    {
+      "name": "James Brown",
+      "role": "The Godfather of Soul",
+      "short": "The Godfather of Soul",
+      "born": "3 May 1933",
+      "died": "25 December 2006",
+      "bio": [
+        "Born in South Carolina into deep poverty, he became known as the hardest-working man in show business.",
+        "Hits such as I Got You (I Feel Good) and Papa's Got a Brand New Bag helped invent funk music.",
+        "His rhythms have been sampled by countless artists, and he was among the first inductees into the Rock and Roll Hall of Fame. He died aged 73."
+      ]
+    }
+  ],
+  "history": [
+    {
+      "year": "1957",
+      "head": "The Queen on television",
+      "body": "Speaking live from Sandringham, the Queen gives the first televised Christmas broadcast, 25 years after her grandfather's first message on radio."
+    },
+    {
+      "year": "1066",
+      "head": "A Christmas coronation",
+      "body": "William, Duke of Normandy, victor at Hastings, is crowned King of England in Westminster Abbey."
+    },
+    {
+      "year": "1776",
+      "head": "Washington crosses the Delaware",
+      "body": "On Christmas night George Washington leads his army across the icy river, before a surprise victory at Trenton."
+    },
+    {
+      "year": "1990",
+      "head": "The web comes to life",
+      "body": "At CERN, Britain's Tim Berners-Lee and Robert Cailliau make the first successful link between a web browser and a server."
+    }
+  ],
+  "charts": [
+    {
+      "year": "1967",
+      "uk": [
+        "The Beatles",
+        "Hello, Goodbye"
+      ],
+      "us": [
+        "The Monkees",
+        "Daydream Believer"
+      ]
+    },
+    {
+      "year": "1975",
+      "uk": [
+        "Queen",
+        "Bohemian Rhapsody"
+      ],
+      "us": [
+        "KC and the Sunshine Band",
+        "That's the Way (I Like It)"
+      ]
+    },
+    {
+      "year": "1985",
+      "uk": [
+        "Shakin' Stevens",
+        "Merry Christmas Everyone"
+      ],
+      "us": [
+        "Lionel Richie",
+        "Say You, Say Me"
+      ]
+    }
+  ],
+  "sport": [
+    {
+      "year": "1965",
+      "head": "The last Christmas Day match",
+      "body": "Blackpool beat Blackburn Rovers 4–2 at Bloomfield Road, with young Alan Ball among the scorers, in England's last Christmas Day league game."
+    },
+    {
+      "year": "1950",
+      "head": "Sugar Ray in Frankfurt",
+      "body": "On a European tour, the great Sugar Ray Robinson stops German middleweight Hans Stretz in the fifth round on Christmas Day."
+    },
+    {
+      "year": "1951",
+      "head": "Christmas Day cricket",
+      "body": "West Indies beat Australia by six wickets in Adelaide, completing the win on Christmas Day – a rare Test with play on 25 December."
+    }
+  ],
+  "questions": {
+    "history": "Which of these surprised you most?",
+    "charts": "Which one would you put on first?",
+    "sport": "Do you remember any of these?"
+  },
+  "captions": {
+    "born": "🎂 Born on this day – 25 December\n\nWho remembers Kenny Everett's Video Show – all in the best possible taste? 📺\n\n⭐ Kenny Everett (1944)\nThe Seaforth-born DJ was one of the first voices on Radio 1 in 1967, famous for his homemade jingles. On TV he gave us Sid Snot, Cupid Stunt and Captain Kremmen – and a Christmas Day birthday to boot.\n\nAlso born today:\n• Annie Lennox (1954) – the Aberdeen voice of Eurythmics, 72 today\n• Shane MacGowan (1957) – The Pogues' poet, who gave us Fairytale of New York\n• Humphrey Bogart (1899) – Casablanca's Rick, Hollywood's greatest leading man\n• Sissy Spacek (1949) – Oscar winner for Coal Miner's Daughter, 77 today\n• Isaac Newton (1642) – the Lincolnshire genius who explained gravity\n\nSwipe through for their stories ➡️",
+    "remembered": "🕊️ We remember – 25 December\n\nIs it really Christmas until you've heard Last Christmas on the radio? 🎄\n\n⭐ George Michael (2016)\nThe East Finchley lad formed Wham! with his school friend Andrew Ridgeley, and their Last Christmas is still a festive favourite. His solo album Faith conquered America too, and he quietly gave millions to charity.\n\nAlso remembered today:\n• Charlie Chaplin (1977) – the Walworth boy who became the Little Tramp\n• Dean Martin (1995) – Rat Pack crooner of That's Amore\n• James Brown (2006) – the Godfather of Soul\n\nSwipe through for their stories ➡️",
+    "history": "📜 On this day in history – 25 December\n\nDid your family stop everything for the Christmas broadcast at three o'clock? 📺\n\n⭐ 1957 – The Queen's first televised Christmas message\nSpeaking live from the Long Library at Sandringham, the Queen said she hoped television would make her message \"more personal and direct\". It came 25 years after her grandfather, George V, gave the first royal Christmas message on the radio.\n\nAlso on this day:\n• 1066 – William the Conqueror is crowned in Westminster Abbey\n• 1776 – George Washington crosses the icy Delaware before victory at Trenton\n• 1990 – Tim Berners-Lee makes the first successful web browser-to-server link",
+    "charts": "🎵 Number one on this day – 25 December\n\nWhere were you when Bohemian Rhapsody was the Christmas Number 1? 🎄\n\n⭐ Queen – \"Bohemian Rhapsody\"\nNearly six minutes long with no proper chorus, it was said to be too long for radio – yet it topped the British charts for nine weeks over Christmas 1975. In 1967 The Monkees' Manchester-born Davy Jones was top in America while The Beatles ruled at home.\n\n🇬🇧 UK\n• 1967 – The Beatles, \"Hello, Goodbye\"\n• 1975 – Queen, \"Bohemian Rhapsody\"\n• 1985 – Shakin' Stevens, \"Merry Christmas Everyone\"\n\n🇺🇸 US\n• 1967 – The Monkees, \"Daydream Believer\"\n• 1975 – KC and the Sunshine Band, \"That's the Way (I Like It)\"\n• 1985 – Lionel Richie, \"Say You, Say Me\"",
+    "sport": "🏆 Sport on this day – 25 December\n\nDid anyone in your family go to the football on Christmas Day? ⚽\n\n⭐ 1965 – England's last Christmas Day league match\nBlackpool beat Blackburn Rovers 4–2 at Bloomfield Road in front of more than 20,000 fans, with 20-year-old Alan Ball among the scorers. Seven months later he was a World Cup winner.\n\nAlso on this day:\n• 1950 – Sugar Ray Robinson stops Hans Stretz in Frankfurt\n• 1951 – West Indies beat Australia in a Christmas Day finish in Adelaide"
+  }
+}
